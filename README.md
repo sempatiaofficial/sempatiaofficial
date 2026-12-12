@@ -12,4 +12,4 @@ I develop applications.
 ---
 
 ### МSocial media
-* **Telegram:** [sempatiatgk]((https://t.me/sempatiatgk2))
+* **Telegram:** [sempatiatgk](https://t.me/sempatiatgk2)

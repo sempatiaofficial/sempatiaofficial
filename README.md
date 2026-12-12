@@ -13,5 +13,5 @@ I enjoy "vibe-coding" games :)
 
 ---
 
-### МSocial media
+### Social media
 * **Telegram:** [sempatiatgk](https://t.me/sempatiatgk2)
